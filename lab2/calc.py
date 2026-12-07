@@ -8,6 +8,16 @@ def sub(a, b):
     return a - b
 
 
+def mul(a, b):
+    return a * b
+
+
+def div(a, b):
+    if b == 0:
+        return None
+    return a / b
+
+
 def power(a, b):
     return a ** b
 
@@ -15,7 +25,9 @@ def main():
     while True:
         print("1 - сложение")
         print("2 - вычитание")
-        print("3 - возведение в степень")
+        print("3 - умножение")
+        print("4 - деление")
+        print("5 - возведение в степень")
         print("0 - выход")
         choice = input("Выберите операцию: ")
         if choice == "0":
@@ -27,6 +39,13 @@ def main():
         elif choice == "2":
             print("Результат:", sub(a, b))
         elif choice == "3":
+            print("Результат:", mul(a, b))
+        elif choice == "4":
+            if b == 0:
+                print("На ноль делить нельзя")
+            else:
+                print("Результат:", div(a, b))
+        elif choice == "5":
             print("Результат:", power(a, b))
         else:
             print("Нет такой операции")
