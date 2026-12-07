@@ -21,6 +21,12 @@ def div(a, b):
 def power(a, b):
     return a ** b
 
+
+def mod(a, b):
+    if b == 0:
+        return None
+    return a % b
+
 def main():
     while True:
         print("1 - сложение")
@@ -28,6 +34,7 @@ def main():
         print("3 - умножение")
         print("4 - деление")
         print("5 - возведение в степень")
+        print("6 - остаток от деления")
         print("0 - выход")
         choice = input("Выберите операцию: ")
         if choice == "0":
@@ -47,6 +54,11 @@ def main():
                 print("Результат:", div(a, b))
         elif choice == "5":
             print("Результат:", power(a, b))
+        elif choice == "6":
+            if b == 0:
+                print("На ноль делить нельзя")
+            else:
+                print("Результат:", mod(a, b))
         else:
             print("Нет такой операции")
 
