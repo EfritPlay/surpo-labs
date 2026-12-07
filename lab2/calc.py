@@ -11,8 +11,8 @@ def sub(a, b):
 def power(a, b):
     return a ** b
 
-a = float(input("Первое число: "))
-b = float(input("Второе число: "))
+a = float(input("Первое число: ").replace(",", "."))
+b = float(input("Второе число: ").replace(",", "."))
 print("Сумма:", add(a, b))
 print("Разность:", sub(a, b))
 print("Степень:", power(a, b))
