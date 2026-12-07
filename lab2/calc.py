@@ -11,8 +11,25 @@ def sub(a, b):
 def power(a, b):
     return a ** b
 
-a = float(input("Первое число: ").replace(",", "."))
-b = float(input("Второе число: ").replace(",", "."))
-print("Сумма:", add(a, b))
-print("Разность:", sub(a, b))
-print("Степень:", power(a, b))
+def main():
+    while True:
+        print("1 - сложение")
+        print("2 - вычитание")
+        print("3 - возведение в степень")
+        print("0 - выход")
+        choice = input("Выберите операцию: ")
+        if choice == "0":
+            break
+        a = float(input("Первое число: ").replace(",", "."))
+        b = float(input("Второе число: ").replace(",", "."))
+        if choice == "1":
+            print("Результат:", add(a, b))
+        elif choice == "2":
+            print("Результат:", sub(a, b))
+        elif choice == "3":
+            print("Результат:", power(a, b))
+        else:
+            print("Нет такой операции")
+
+
+main()
