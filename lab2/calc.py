@@ -27,6 +27,10 @@ def mod(a, b):
         return None
     return a % b
 
+
+def percent(a, b):
+    return a * b / 100
+
 def main():
     while True:
         print("1 - сложение")
