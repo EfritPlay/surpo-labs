@@ -39,6 +39,7 @@ def main():
         print("4 - деление")
         print("5 - возведение в степень")
         print("6 - остаток от деления")
+        print("7 - процент от числа")
         print("0 - выход")
         choice = input("Выберите операцию: ")
         if choice == "0":
@@ -63,6 +64,8 @@ def main():
                 print("На ноль делить нельзя")
             else:
                 print("Результат:", mod(a, b))
+        elif choice == "7":
+            print("Результат:", percent(a, b))
         else:
             print("Нет такой операции")
 
