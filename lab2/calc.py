@@ -31,6 +31,10 @@ def mod(a, b):
 def percent(a, b):
     return a * b / 100
 
+
+def avg(a, b):
+    return (a + b) / 2
+
 def main():
     while True:
         print("1 - сложение")
@@ -40,6 +44,7 @@ def main():
         print("5 - возведение в степень")
         print("6 - остаток от деления")
         print("7 - процент от числа")
+        print("8 - среднее арифметическое")
         print("0 - выход")
         choice = input("Выберите операцию: ")
         if choice == "0":
@@ -66,6 +71,8 @@ def main():
                 print("Результат:", mod(a, b))
         elif choice == "7":
             print("Результат:", percent(a, b))
+        elif choice == "8":
+            print("Результат:", avg(a, b))
         else:
             print("Нет такой операции")
 
