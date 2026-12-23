@@ -55,6 +55,10 @@ def factorial(n):
     return res
 
 
+def cube(a):
+    return a ** 3
+
+
 def main():
     while True:
         print("1 - сложение")
