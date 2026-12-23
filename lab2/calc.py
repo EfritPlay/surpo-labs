@@ -36,6 +36,12 @@ def avg(a, b):
     return (a + b) / 2
 
 
+def sqrt_val(a):
+    if a < 0:
+        return None
+    return a ** 0.5
+
+
 def main():
     while True:
         print("1 - сложение")
