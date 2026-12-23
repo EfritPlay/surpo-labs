@@ -20,6 +20,8 @@ def run_tests():
     assert calc.abs_val(-7) == 7, "Ошибка в abs_val"
     assert calc.factorial(5) == 120, "Ошибка в factorial"
     assert calc.factorial(-3) is None, "Ошибка в factorial для отрицательного числа"
+    assert calc.cube(3) == 27, "Ошибка в cube"
+    assert calc.cube(-2) == -8, "Ошибка в cube для отрицательного числа"
 
 
 if __name__ == "__main__":
