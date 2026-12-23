@@ -29,7 +29,7 @@ def mod(a, b):
 
 
 def percent(a, b):
-    return round(a * b / 10, 2)
+    return round(a * b / 100, 2)
 
 
 def avg(a, b):
