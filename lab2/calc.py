@@ -56,10 +56,20 @@ def main():
         print("6 - остаток от деления")
         print("7 - процент от числа")
         print("8 - среднее арифметическое")
+        print("9 - квадратный корень")
+        print("10 - модуль числа")
         print("0 - выход")
         choice = input("Выберите операцию: ")
         if choice == "0":
             break
+        if choice in ("9", "10"):
+            a = float(input("Число: ").replace(",", "."))
+            if choice == "9":
+                res = sqrt_val(a)
+                print("Нельзя извлечь корень из отрицательного числа" if res is None else f"Результат: {res}")
+            else:
+                print("Результат:", abs_val(a))
+            continue
         a = float(input("Первое число: ").replace(",", "."))
         b = float(input("Второе число: ").replace(",", "."))
         if choice == "1":
