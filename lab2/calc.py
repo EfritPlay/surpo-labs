@@ -35,6 +35,7 @@ def percent(a, b):
 def avg(a, b):
     return (a + b) / 2
 
+
 def main():
     while True:
         print("1 - сложение")
@@ -77,4 +78,5 @@ def main():
             print("Нет такой операции")
 
 
-main()
+if __name__ == "__main__":
+    main()
