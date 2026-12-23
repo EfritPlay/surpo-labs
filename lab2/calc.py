@@ -46,6 +46,15 @@ def abs_val(a):
     return abs(a)
 
 
+def factorial(n):
+    if n < 0 or int(n) != n:
+        return None
+    res = 1
+    for i in range(2, int(n) + 1):
+        res *= i
+    return res
+
+
 def main():
     while True:
         print("1 - сложение")
