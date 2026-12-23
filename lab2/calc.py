@@ -42,6 +42,10 @@ def sqrt_val(a):
     return a ** 0.5
 
 
+def abs_val(a):
+    return abs(a)
+
+
 def main():
     while True:
         print("1 - сложение")
