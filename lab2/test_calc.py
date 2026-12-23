@@ -15,6 +15,11 @@ def run_tests():
     assert calc.mod(10, 3) == 1, "Ошибка в mod"
     assert calc.percent(200, 15) == 30, f"Ошибка в percent: получено {calc.percent(200, 15)}"
     assert calc.avg(4, 6) == 5, "Ошибка в avg"
+    assert calc.sqrt_val(16) == 4, "Ошибка в sqrt_val"
+    assert calc.sqrt_val(-1) is None, "Ошибка в sqrt_val для отрицательного числа"
+    assert calc.abs_val(-7) == 7, "Ошибка в abs_val"
+    assert calc.factorial(5) == 120, "Ошибка в factorial"
+    assert calc.factorial(-3) is None, "Ошибка в factorial для отрицательного числа"
 
 
 if __name__ == "__main__":
